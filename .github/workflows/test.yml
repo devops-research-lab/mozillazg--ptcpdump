@@ -307,6 +307,8 @@ jobs:
 
           export PTCPDUMP_EXTRA_ARGS="${{ env.PTCPDUMP_EXTRA_ARGS }}"
 
+          export GOCOVERDIR="/host/${{ env.GOCOVERDIR }}"
+
 
           bash /host/testdata/test_rotate_filesize.sh /host/ptcpdump/ptcpdump
 
